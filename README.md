@@ -68,7 +68,7 @@ Egresado en **Ingeniería en Sistemas Computacionales** por el *Instituto Tecnol
 
 <br/>
 
-[![Streak Streak](https://github-readme-streak-stats.herokuapp.com/?user=TU-USUARIO&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+[![Streak Streak](https://github-readme-streak-stats.herokuapp.com/?user=MAFY284&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 </div>
 
@@ -77,6 +77,6 @@ Egresado en **Ingeniería en Sistemas Computacionales** por el *Instituto Tecnol
 <div align="center">
 
 📫 **¿Quieres contactarme o colaborar en un proyecto?**  
-Escríbeme a: [al23020310@itsa.edu.mx](mailto:al23020310@itsa.edu.mx)
+Escríbeme a: [mafy284@outlook.com](mailto:mafy284@outlook.com)
 
 </div>
