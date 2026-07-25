@@ -4,7 +4,7 @@
 
 ### 🎓 Ingeniero en Sistemas Computacionales | Full Stack & AI Enthusiast
 
-[![Email](https://img.shields.io/badge/Email-al23020310%40itsa.edu.mx-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:al23020310@itsa.edu.mx)
+[![Email](https://img.shields.io/badge/Email-mafy284@outlook.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mafy284@outlook.com)
 [![Location](https://img.shields.io/badge/Ubicación-Michoacán%2C%20México-0078D4?style=for-the-badge&logo=google-maps&logoColor=white)](#)
 [![Status](https://img.shields.io/badge/Estado-Open%20to%20Projects-brightgreen?style=for-the-badge)](#)
 
@@ -63,8 +63,8 @@ Egresado en **Ingeniería en Sistemas Computacionales** por el *Instituto Tecnol
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=MAFY284&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAFY284&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 
 <br/>
 
